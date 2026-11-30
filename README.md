@@ -30,7 +30,7 @@
 
 > 将本仓库开启 GitHub Pages 后即可直接访问：
 >
-> **`https://<你的用户名>.github.io/<仓库名>/`**
+> **`[https://<你的用户名>.github.io/<仓库名>/](https://arukassss.github.io/v2rayng-routing-converter/)`**
 
 ### 方式二：本地离线使用
 
